@@ -25,3 +25,5 @@ To build VICE:
     ./configure --prefix=$HOME/usr/local --disable-debug
     make
     make install
+
+Now run `x64sc`.
