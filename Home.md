@@ -1,7 +1,7 @@
 What is this?
 -------------
 
-This is a fork of [VICE](https://vice-emu.sourceforge.io/), the Versatile Commodore Emulator. I had trouble getting it to build on my machine, so I made this repository to patch it.
+This is a fork of [VICE](https://vice-emu.sourceforge.io/), the Versatile Commodore Emulator. I had trouble getting it to build on my machine, so I made this repository to patch some minor compile issues. See commit history.
 
 Building
 --------
